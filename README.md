@@ -67,6 +67,9 @@ https://bigurban.github.io/Coalition-Government-Formation-Simulator/ 에서 이�
   - 프랑스식 결선투표제를 단순다수제처럼 사용자가 직접 1차 및 2차 당선 의석을 입력하여 반영하는 방식으로 전면 수정 (지표 계산(갤러거 인덱스, 선거 변동성 등)은 정당의 온전한 지지세를 보여주는 1차 득표율을 기준값으로 사용)
   - 웨스트민스터 배열의 그래프 시각화를 사각형(Square) 마커 기반으로 변경
   - 입력 테이블의 열 순서도 [정당명, 정당 상태, (비례대표제/소선거구제 작동용 득표율 메뉴 - 이전 득표율, 득표율 (모두 단위는 %)), (결선투표제 작동용 득표율 메뉴 - 이전 1/2차 득표율, 1/2차 득표율 (모두 단위는 %), 지역구 의석(혼합형 비례대표제/소선거구제 작동용), 결선투표용 지역구 의석 메뉴(1차 당선의석 수/2차 당선의석 수), 이념위치(1-10)] 순으로 조정
+
+* 버전 2.5.0 (ROK 108(2026). 12. 18)
+  - 1990년 선거에서 2010년 선거까지 헝가리에서 사용된 3중 혼합형 제도(결선투표제 소선거구(176석) + 주(지역)별 폐쇄명부 기반 비례지역구(전체 총합 최대 152석) + 보정용 폐쇄명부 기반 비례전국구(전체 총합 최소 58석))를 반영하여 추가
  
 
  ## 참고문헌 -
@@ -83,4 +86,5 @@ https://bigurban.github.io/Coalition-Government-Formation-Simulator/ 에서 이�
   - Smith, J. Parker (1910). "Oral evidence", Royal Commission on Systems of Election, Minutes of Evidence, CD 5352, London: HMSO.
   - Farrell, D., 전용주 옮김 및 옮김 수정 (2017) 『선거제도의 이해』. 파주:한울아카데미.
   - 정병기 (2024). “그리스의 2023년 총선과 정당 구도 변화: 추가의석 효과와 경제 이슈 투표.”, 『선거연구』, (20), 59-80.
-  -  [추후 관련 참고문헌 발견 및 새 개념 추가 시마다 추가 예정]
+  - Birch, S. & Millard, F. & Popescu, M. & Williams, K., 2002. Embodying Democracy: Electoral System Design in Post-Communist Europe, New York: Palgrave Macmillan.
+  - [추후 관련 참고문헌 발견 및 새 개념 추가 시마다 추가 예정]
