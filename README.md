@@ -80,11 +80,11 @@ https://bigurban.github.io/Coalition-Government-Formation-Simulator/ 에서 이�
   - Gallagher, M. (1991). "Proportionality, disproportionality and electoral systems." Electoral Studies, 10(1), 33-51.
   - Kendall, M. G., & Stuart, A. (1950). "The Law of the Cubic Proportion in Election Results." The British Journal of Sociology, 1(3), 183-196.
   - Laakso, M., & Taagepera, R. (1979). "Effective" Number of Parties: A Measure with Application to West Europe. Comparative Political Studies, 12(1), 3-27.
-  - Powell, E. N., & Tucker, J. A. (2009a) “Applying new approaches to electoral volatility: East vs. West”,Working paper.
-  - Powell, E. N., & Tucker, J. A. (2009b) “New approaches to electoral volatility: Evidence from postcommunist countries”. Working paper.
+  - Powell, E. N., & Tucker, J. A. (2009a). “Applying new approaches to electoral volatility: East vs. West”,Working paper.
+  - Powell, E. N., & Tucker, J. A. (2009b). “New approaches to electoral volatility: Evidence from postcommunist countries”. Working paper.
   - Shapley, L. S., & Shubik, M. (1954). "A method for evaluating the distribution of power in a committee system." American Political Science Review, 48(3), 787-792.
   - Smith, J. Parker (1910). "Oral evidence", Royal Commission on Systems of Election, Minutes of Evidence, CD 5352, London: HMSO.
-  - Farrell, D., 전용주 옮김 및 옮김 수정 (2017) 『선거제도의 이해』. 파주:한울아카데미.
+  - Farrell, D., 전용주 옮김 및 옮김 수정 (2017). 『선거제도의 이해』. 파주:한울아카데미.
   - 정병기 (2024). “그리스의 2023년 총선과 정당 구도 변화: 추가의석 효과와 경제 이슈 투표.”, 『선거연구』, (20), 59-80.
-  - Birch, S. & Millard, F. & Popescu, M. & Williams, K., 2002. Embodying Democracy: Electoral System Design in Post-Communist Europe, New York: Palgrave Macmillan.
+  - Birch, S. & Millard, F. & Popescu, M. & Williams, K., (2002). Embodying Democracy: Electoral System Design in Post-Communist Europe, New York: Palgrave Macmillan.
   - [추후 관련 참고문헌 발견 및 새 개념 추가 시마다 추가 예정]
